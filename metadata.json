@@ -1,0 +1,6 @@
+{
+  "name": "SautiPap",
+  "description": "Fast offline Text-to-Speech studio with local audio storage, history management, dark mode, and multi-format audio export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

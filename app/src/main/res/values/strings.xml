@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">SautiPap</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_history">History</string>
+    <string name="studio_tagline">Instant Offline Text-to-Speech</string>
+    <string name="text_input_placeholder">Type or paste text to convert into speech instantly…</string>
+    <string name="title_input_label">Clip Title (optional)</string>
+    <string name="btn_preview_speak">Preview</string>
+    <string name="btn_stop_preview">Stop</string>
+    <string name="btn_generate_save">Generate &amp; Save Offline</string>
+    <string name="btn_export">Export Audio</string>
+    <string name="history_empty_title">No Saved Audio Yet</string>
+    <string name="history_empty_subtitle">Convert text in the Studio to save offline-ready speech clips you can play and export anytime.</string>
+    <string name="cd_play">Play audio</string>
+    <string name="cd_pause">Pause audio</string>
+    <string name="cd_stop">Stop playback</string>
+    <string name="cd_delete">Delete clip</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_export">Export audio format</string>
+    <string name="cd_share">Share audio file</string>
+    <string name="cd_theme_toggle">Change appearance theme</string>
+    <string name="cd_voice_settings">Voice and speed settings</string>
+    <string name="cd_studio_banner">Acoustic soundwave studio backdrop</string>
+    <string name="cd_empty_history">Acoustic waveform empty history illustration</string>
+</resources>
